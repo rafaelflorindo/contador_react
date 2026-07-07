@@ -1,0 +1,103 @@
+.contadorContainer {
+    display: flex;
+    flex-direction: column; 
+    height: 300px;
+    width: 90%;
+    max-width: 400px; 
+    border-radius: 10px;
+    background-color: #e2e2e2;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    box-sizing: border-box;
+}
+
+.cont {
+    position: relative; 
+    display: flex;
+    flex-direction: row;
+    width: 90%;
+    height: 150px;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    background-color: #f2f2f2;
+    box-sizing: border-box;
+}
+
+.cont h1, .cont {
+    font-size: 60px;
+    font-weight: bold;
+    color: #000;
+}
+
+.cont h1 {
+    margin: 0 30px; 
+}
+
+.cont button {
+    width: 60px;
+    height: 60px;
+    border-radius: 10px;
+    background-color: green;
+    border: none;
+    cursor: pointer;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    font-size: 22px;
+    color: #fff;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.cont button:hover {
+    background-color: darkgreen;
+}
+
+.contadorContainer > button {
+    width: 150px;
+    height: 50px;
+    border-radius: 10px;
+    background-color: #333;
+    border: none;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    
+    font-size: 22px;
+    color: #fff;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.contadorContainer > button:hover {
+    background-color: #555;
+}
+
+.mensagemErro {
+    position: absolute;
+    top: 10px; 
+    color: #d9534f;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 15px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.credito {
+    font-size: 12px;
+    font-style: italic;
+    color: #666;
+    font-weight: normal;
+    margin-top: 15px;
+}
